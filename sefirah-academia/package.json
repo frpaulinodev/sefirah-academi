@@ -1,0 +1,21 @@
+{
+  "name": "sefirah-academia",
+  "private": true,
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Sefirah · Academia de Economía — app de estudio de Economía (universidad en Colombia) con temática inspirada en LOTM. © 2026 FRPROGRAMITY · by FR",
+  "scripts": {
+    "domain": "tsc -p tsconfig.json",
+    "bank": "node scripts/build-bank.mjs && node scripts/build-formulas.mjs",
+    "test": "npm run domain && node --test tests/*.test.mjs",
+    "artifact": "npm run domain && npm run bank && node scripts/build-artifact.mjs",
+    "pages": "npm run artifact && node scripts/build-pages.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  }
+}

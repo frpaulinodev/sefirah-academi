@@ -1,0 +1,199 @@
+[
+  {
+    "id": "cu-01",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "derivadas",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Calcula $\\lim_{x\\to 3}\\frac{x^2-9}{x-3}$.",
+    "respuesta": 6,
+    "pasos": [
+      "Al sustituir $x=3$ queda $\\frac{0}{0}$: hay que simplificar.",
+      "Factoriza: $\\frac{(x-3)(x+3)}{x-3} = x+3$ para $x \\neq 3$.",
+      "$\\lim_{x\\to 3}(x+3) = 6$."
+    ]
+  },
+  {
+    "id": "cu-02",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "derivadas",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "El costo total es $C(q) = 0.5q^2 + 10q + 200$. ¿Cuál es el costo marginal en $q = 20$?",
+    "respuesta": 30,
+    "pasos": [
+      "El costo marginal es la derivada: $CMg(q) = C'(q) = q + 10$.",
+      "En $q = 20$: $CMg = 20 + 10 = 30$."
+    ]
+  },
+  {
+    "id": "cu-03",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "parciales",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Sea $f(x,y) = 3x^2y + 2y^3$. Calcula $\\frac{\\partial f}{\\partial x}$ en el punto $(1,2)$.",
+    "respuesta": 12,
+    "pasos": [
+      "Deriva respecto a $x$ tratando $y$ como constante: $f_x = 6xy$ (el término $2y^3$ no depende de $x$).",
+      "En $(1,2)$: $f_x = 6\\cdot 1\\cdot 2 = 12$."
+    ]
+  },
+  {
+    "id": "cu-04",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "parciales",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Para la función de producción $Q = 5L^{0.7}K^{0.3}$, ¿cuál es la elasticidad del producto respecto al trabajo $L$?",
+    "respuesta": 0.7,
+    "pasos": [
+      "Elasticidad: $\\varepsilon_{Q,L} = \\frac{\\partial Q}{\\partial L}\\cdot\\frac{L}{Q}$.",
+      "$\\frac{\\partial Q}{\\partial L} = 0.7\\cdot 5L^{-0.3}K^{0.3} = 0.7\\,\\frac{Q}{L}$.",
+      "Entonces $\\varepsilon_{Q,L} = 0.7$: en una Cobb-Douglas el exponente es la elasticidad."
+    ],
+    "tolerancia": 0.001
+  },
+  {
+    "id": "cu-05",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "optimizacion",
+    "dificultad": 3,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Maximiza $U = xy$ sujeto a $2x + 4y = 40$. ¿Cuál es el valor óptimo de $x$?",
+    "respuesta": 10,
+    "pasos": [
+      "Lagrangiano: $\\mathcal{L} = xy + \\lambda(40 - 2x - 4y)$.",
+      "Condiciones de primer orden: $y = 2\\lambda$ y $x = 4\\lambda$, por lo tanto $x = 2y$.",
+      "Sustituye en la restricción: $2(2y) + 4y = 40 \\Rightarrow y = 5,\\ x = 10,\\ \\lambda = 2.5$."
+    ]
+  },
+  {
+    "id": "cu-06",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "optimizacion",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En un punto crítico de $f(x,y)$ se cumple $f_{xx} > 0$ y $|H| = f_{xx}f_{yy} - f_{xy}^2 > 0$. El punto es:",
+    "opciones": [
+      "Un mínimo local",
+      "Un máximo local",
+      "Un punto de silla",
+      "No se puede concluir nada"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "$|H| > 0$ descarta el punto de silla.",
+      "Con $|H|>0$, el signo de $f_{xx}$ decide: positivo indica convexidad local.",
+      "Por tanto es un mínimo local."
+    ]
+  },
+  {
+    "id": "cu-07",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "algebra",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Calcula el determinante de $A = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$.",
+    "respuesta": 2,
+    "pasos": [
+      "Para una matriz $2\\times2$: $|A| = ad - bc$.",
+      "$|A| = 2\\cdot 3 - 1\\cdot 4 = 2$. Como $|A| \\neq 0$, la matriz es invertible."
+    ]
+  },
+  {
+    "id": "cu-08",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "algebra",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Resuelve el sistema $2x + y = 7$ y $x - y = 2$. ¿Cuánto vale $x$?",
+    "respuesta": 3,
+    "pasos": [
+      "Suma las dos ecuaciones para eliminar $y$: $3x = 9$.",
+      "$x = 3$ y, reemplazando, $y = 1$."
+    ]
+  },
+  {
+    "id": "cu-09",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "optimizacion",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "Una firma produce con $Q = L^{0.5}K^{0.5}$, paga $w = 4$ por trabajo y $r = 1$ por capital, y quiere producir $Q = 10$ al menor costo. ¿Cuántas unidades de $L$ contrata?",
+    "respuesta": 5,
+    "pasos": [
+      "Minimiza $wL + rK$ sujeto a $Q = 10$. La condición de tangencia es $TMST = \\frac{PMg_L}{PMg_K} = \\frac{K}{L} = \\frac{w}{r} = 4$.",
+      "Entonces $K = 4L$. Sustituye: $\\sqrt{L\\cdot 4L} = 2L = 10$.",
+      "$L^* = 5$, $K^* = 20$ y el costo mínimo es $4(5) + 1(20) = 40$."
+    ],
+    "integra": [
+      "optimizacion",
+      "parciales"
+    ]
+  },
+  {
+    "id": "cu-10",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "derivadas",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "El beneficio de una empresa es $\\pi(q) = -2q^2 + 40q - 50$. ¿Qué cantidad maximiza el beneficio?",
+    "respuesta": 10,
+    "pasos": [
+      "Condición de primer orden: $\\pi'(q) = -4q + 40 = 0 \\Rightarrow q = 10$.",
+      "Segundo orden: $\\pi''(q) = -4 < 0$, así que es un máximo.",
+      "Beneficio máximo: $\\pi(10) = -200 + 400 - 50 = 150$."
+    ],
+    "integra": [
+      "derivadas",
+      "optimizacion"
+    ]
+  },
+  {
+    "id": "cu-11",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "algebra",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "mcq",
+    "enunciado": "En un punto crítico de $f(x,y)$ el hessiano es $H = \\begin{pmatrix} -2 & 1 \\\\ 1 & -3 \\end{pmatrix}$. ¿Qué concluyes?",
+    "opciones": [
+      "Es un máximo local",
+      "Es un mínimo local",
+      "Es un punto de silla",
+      "No se puede concluir"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Menor principal de orden 1: $f_{xx} = -2 < 0$.",
+      "Determinante: $|H| = (-2)(-3) - 1\\cdot1 = 5 > 0$.",
+      "Menores alternando $(-,+)$: hessiano definido negativo, por tanto máximo local."
+    ],
+    "integra": [
+      "algebra",
+      "optimizacion"
+    ]
+  }
+]

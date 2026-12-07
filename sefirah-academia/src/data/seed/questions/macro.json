@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ma-01",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "cuentas",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "El PIB nominal es 1.200 y el PIB real es 1.000 (billones de pesos). ¿Cuál es el deflactor del PIB?",
+    "respuesta": 120,
+    "pasos": [
+      "Deflactor $= \\frac{PIB_{nominal}}{PIB_{real}}\\times 100$.",
+      "$\\frac{1200}{1000}\\times 100 = 120$: los precios están 20% por encima del año base."
+    ]
+  },
+  {
+    "id": "ma-02",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "cuentas",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "La población económicamente activa es de 25 millones y hay 2,5 millones de desocupados. ¿Cuál es la tasa de desempleo (%)?",
+    "respuesta": 10,
+    "pasos": [
+      "$TD = \\frac{\\text{Desocupados}}{PEA}\\times 100$.",
+      "$\\frac{2.5}{25}\\times 100 = 10\\%$."
+    ],
+    "unidad": "%"
+  },
+  {
+    "id": "ma-03",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Si la propensión marginal a consumir es $c = 0.8$, ¿cuál es el multiplicador del gasto en una economía cerrada con impuestos fijos?",
+    "respuesta": 5,
+    "pasos": [
+      "Multiplicador keynesiano: $k = \\frac{1}{1 - c}$.",
+      "$k = \\frac{1}{0.2} = 5$."
+    ]
+  },
+  {
+    "id": "ma-04",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "El gobierno aumenta el gasto en $\\Delta G = 100$ (miles de millones) y $c = 0.75$. ¿Cuánto aumenta el producto $\\Delta Y$?",
+    "respuesta": 400,
+    "pasos": [
+      "$k = \\frac{1}{1 - 0.75} = 4$.",
+      "$\\Delta Y = k\\cdot\\Delta G = 4\\cdot 100 = 400$."
+    ]
+  },
+  {
+    "id": "ma-05",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En el modelo IS-LM, una política monetaria expansiva provoca:",
+    "opciones": [
+      "LM a la derecha: baja $i$ y sube $Y$",
+      "IS a la derecha: suben $i$ y $Y$",
+      "LM a la izquierda: sube $i$ y baja $Y$",
+      "Ningún cambio en el corto plazo"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Más oferta monetaria baja la tasa de interés para cada nivel de $Y$.",
+      "Eso desplaza la LM hacia la derecha.",
+      "Con $i$ más bajo sube la inversión: nuevo equilibrio con $i\\downarrow$ e $Y\\uparrow$."
+    ]
+  },
+  {
+    "id": "ma-06",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "abierta",
+    "dificultad": 3,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Mundell-Fleming con tipo de cambio flexible y movilidad perfecta de capitales: una política fiscal expansiva es…",
+    "opciones": [
+      "Ineficaz: la moneda se aprecia y las exportaciones netas caen hasta compensarla",
+      "Muy eficaz: el producto sube mucho",
+      "Eficaz porque deprecia la moneda",
+      "Eficaz porque sube la tasa de interés interna de forma permanente"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La IS se desplaza a la derecha y presiona al alza la tasa de interés.",
+      "Entran capitales y la moneda se aprecia.",
+      "Caen las exportaciones netas hasta que $Y$ vuelve a su nivel: el gasto desplaza a las exportaciones netas."
+    ]
+  },
+  {
+    "id": "ma-07",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "La curva de Phillips de corto plazo describe:",
+    "opciones": [
+      "Una relación inversa entre inflación y desempleo",
+      "Una relación directa entre inflación y crecimiento del PIB",
+      "La relación entre tasa de interés y producto",
+      "La relación entre tipo de cambio y balanza comercial"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "En el corto plazo, menos desempleo suele venir con más presión sobre precios y salarios.",
+      "Con expectativas: $\\pi = \\pi^e - \\beta(u - u_n)$.",
+      "En el largo plazo, cuando $\\pi = \\pi^e$, la curva es vertical en $u_n$."
+    ]
+  },
+  {
+    "id": "ma-08",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Si el PIB per cápita crece 3,5% anual, ¿en cuántos años se duplica aproximadamente? Usa la regla del 70.",
+    "respuesta": 20,
+    "pasos": [
+      "Regla del 70: años para duplicar $\\approx \\frac{70}{g}$, con $g$ en %.",
+      "$\\frac{70}{3.5} = 20$ años."
+    ],
+    "tolerancia": 0.5
+  },
+  {
+    "id": "ma-09",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "En una economía cerrada, $C = 50 + 0.8Y$, $I = 100$ y $G = 50$. ¿Cuál es el producto de equilibrio?",
+    "respuesta": 1000,
+    "pasos": [
+      "Equilibrio renta-gasto: $Y = C + I + G = 50 + 0.8Y + 100 + 50$.",
+      "$0.2Y = 200$.",
+      "$Y^* = 1000$, igual a gasto autónomo (200) por multiplicador (5)."
+    ],
+    "integra": [
+      "islm",
+      "cuentas"
+    ]
+  },
+  {
+    "id": "ma-10",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "abierta",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "mcq",
+    "enunciado": "Mundell-Fleming con tipo de cambio flexible: una política monetaria expansiva es…",
+    "opciones": [
+      "Muy eficaz: baja $i$, la moneda se deprecia y suben las exportaciones netas",
+      "Ineficaz porque el tipo de cambio está fijo",
+      "Contraproducente: aprecia la moneda y baja el producto",
+      "Neutral: solo sube la inflación sin efectos reales a corto plazo"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La LM se desplaza a la derecha y la tasa interna tiende a bajar.",
+      "Salen capitales y la moneda se deprecia.",
+      "Las exportaciones netas suben y el producto aumenta: con tipo flexible la política monetaria es la herramienta potente."
+    ],
+    "integra": [
+      "abierta",
+      "islm"
+    ]
+  },
+  {
+    "id": "ma-11",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "Un choque en el precio internacional del petróleo sube los costos de producción en toda la economía.",
+    "enunciado": "En el modelo OA-DA, en el corto plazo:",
+    "opciones": [
+      "La OA se desplaza a la izquierda: sube el nivel de precios y cae el producto (estanflación)",
+      "La DA se desplaza a la derecha: suben precios y producto",
+      "La OA se desplaza a la derecha: bajan los precios",
+      "No hay efecto porque la OA de corto plazo es vertical"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Es un choque de oferta: suben los costos unitarios.",
+      "La OA de corto plazo se desplaza a la izquierda.",
+      "Nuevo equilibrio con $P\\uparrow$ e $Y\\downarrow$. En la curva de Phillips equivale a un desplazamiento hacia arriba."
+    ],
+    "integra": [
+      "oada",
+      "islm"
+    ]
+  }
+]

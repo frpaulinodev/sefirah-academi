@@ -1,0 +1,237 @@
+[
+  {
+    "id": "ec-01",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "prob",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Si $Z \\sim N(0,1)$, ¿cuánto vale aproximadamente $P(Z \\le 1.96)$?",
+    "opciones": [
+      "0.975",
+      "0.950",
+      "0.025",
+      "0.500"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "1.96 es el valor que deja 2.5% en la cola derecha.",
+      "$P(Z \\le 1.96) = 1 - 0.025 = 0.975$.",
+      "Por eso $\\pm 1.96$ delimita el intervalo de confianza del 95%."
+    ]
+  },
+  {
+    "id": "ec-02",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "prob",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Lanzas un dado justo de 6 caras. ¿Cuál es la probabilidad de obtener un número par? (en decimal)",
+    "respuesta": 0.5,
+    "pasos": [
+      "Casos favorables: 2, 4 y 6, es decir 3 de 6.",
+      "$P = \\frac{3}{6} = 0.5$."
+    ]
+  },
+  {
+    "id": "ec-03",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "prob",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Un coeficiente estimado es $\\hat\\beta = 0.6$ con error estándar $0.2$. ¿Cuál es el estadístico $t$ para $H_0: \\beta = 0$?",
+    "respuesta": 3,
+    "pasos": [
+      "$t = \\frac{\\hat\\beta - \\beta_0}{ee(\\hat\\beta)}$.",
+      "$t = \\frac{0.6 - 0}{0.2} = 3$, mayor que 1.96: se rechaza $H_0$ al 5%."
+    ]
+  },
+  {
+    "id": "ec-04",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Estimaste $\\hat{y} = 2 + 0.5x$. ¿Cuál es el valor predicho cuando $x = 10$?",
+    "respuesta": 7,
+    "pasos": [
+      "Sustituye $x = 10$ en la recta estimada.",
+      "$\\hat{y} = 2 + 0.5\\cdot 10 = 7$."
+    ]
+  },
+  {
+    "id": "ec-05",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Si $\\text{Cov}(x,y) = 12$ y $\\text{Var}(x) = 4$, ¿cuál es la pendiente MCO $\\hat\\beta_1$?",
+    "respuesta": 3,
+    "pasos": [
+      "En regresión simple: $\\hat\\beta_1 = \\frac{\\text{Cov}(x,y)}{\\text{Var}(x)}$.",
+      "$\\hat\\beta_1 = \\frac{12}{4} = 3$."
+    ]
+  },
+  {
+    "id": "ec-06",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Una regresión tiene suma de cuadrados explicada $SCE = 80$ y total $SCT = 100$. ¿Cuál es el $R^2$?",
+    "respuesta": 0.8,
+    "pasos": [
+      "$R^2 = \\frac{SCE}{SCT}$.",
+      "$R^2 = \\frac{80}{100} = 0.8$: el modelo explica el 80% de la variación de $y$."
+    ]
+  },
+  {
+    "id": "ec-07",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En el modelo $\\ln(y) = \\beta_0 + \\beta_1\\ln(x) + u$, el coeficiente $\\beta_1$ se interpreta como:",
+    "opciones": [
+      "Una elasticidad: cambio % en $y$ ante un cambio de 1% en $x$",
+      "El cambio en unidades de $y$ por unidad de $x$",
+      "El cambio % en $y$ por unidad de $x$",
+      "El $R^2$ del modelo"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "En log-log, $\\beta_1 = \\frac{d\\ln y}{d\\ln x}$.",
+      "Un cambio de 1% en $x$ se asocia con un cambio de $\\beta_1$% en $y$: es una elasticidad."
+    ]
+  },
+  {
+    "id": "ec-08",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "problemas",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Si los errores son heterocedásticos, los estimadores MCO:",
+    "opciones": [
+      "Siguen siendo insesgados, pero los errores estándar usuales son incorrectos",
+      "Se vuelven sesgados",
+      "Dan un R² igual a cero",
+      "No se pueden calcular"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Homocedasticidad: $\\text{Var}(u\\mid x) = \\sigma^2$. Cuando falla, el insesgamiento no se pierde.",
+      "Lo que falla es la fórmula de la varianza: las pruebas $t$ y $F$ usuales dejan de ser válidas.",
+      "Solución: errores estándar robustos (White) o MCG."
+    ],
+    "subtema": "heterocedasticidad"
+  },
+  {
+    "id": "ec-09",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "panel",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En datos de panel, la prueba de Hausman sirve para elegir entre:",
+    "opciones": [
+      "Efectos fijos y efectos aleatorios",
+      "MCO y máxima verosimilitud",
+      "Modelos lineales y logarítmicos",
+      "Series estacionarias y no estacionarias"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Efectos aleatorios supone que el efecto individual no se correlaciona con los regresores.",
+      "Hausman compara ambos estimadores: si difieren de forma significativa, ese supuesto falla.",
+      "Si se rechaza $H_0$, se prefieren efectos fijos."
+    ]
+  },
+  {
+    "id": "ec-10",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "problemas",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "Estimas con MCO el efecto de los años de educación sobre el salario en Colombia, pero no observas la habilidad de cada persona, que está correlacionada con la educación.",
+    "enunciado": "¿Qué problema hay y qué solución es adecuada?",
+    "opciones": [
+      "Endogeneidad por variable omitida; usar variables instrumentales",
+      "Multicolinealidad; eliminar la educación del modelo",
+      "Heterocedasticidad; aumentar la muestra",
+      "Autocorrelación; usar datos de corte transversal"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La habilidad queda en el error $u$ y se correlaciona con la educación: $\\text{Cov}(x,u) \\neq 0$.",
+      "MCO queda sesgado e inconsistente (sesgo por variable omitida).",
+      "Un instrumento válido se correlaciona con la educación pero no con $u$; por ejemplo, la distancia a una universidad."
+    ],
+    "integra": [
+      "problemas",
+      "mco"
+    ]
+  },
+  {
+    "id": "ec-11",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "Estimaste $\\hat\\beta_1 = 3$ con error estándar $1.2$. Calcula el estadístico $t$ para $H_0: \\beta_1 = 0$.",
+    "respuesta": 2.5,
+    "pasos": [
+      "$t = \\frac{3}{1.2} = 2.5$.",
+      "Como $2.5 > 1.96$, se rechaza $H_0$ al 5%: la variable es estadísticamente significativa."
+    ],
+    "integra": [
+      "mco",
+      "prob"
+    ]
+  },
+  {
+    "id": "ec-12",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "panel",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "mcq",
+    "enunciado": "Regresar una serie de tiempo no estacionaria (por ejemplo, el PIB colombiano con tendencia) sobre otra también no estacionaria puede producir:",
+    "opciones": [
+      "Una regresión espuria: $R^2$ alto sin relación real",
+      "Estimadores siempre más eficientes",
+      "Ausencia total de autocorrelación",
+      "Errores homocedásticos garantizados"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Dos series con tendencia parecen relacionadas aunque no lo estén.",
+      "Revisa estacionariedad con Dickey-Fuller y, si hay raíz unitaria, diferencia las series.",
+      "Si las series están cointegradas, la relación de largo plazo sí es válida."
+    ],
+    "integra": [
+      "panel",
+      "problemas"
+    ]
+  }
+]

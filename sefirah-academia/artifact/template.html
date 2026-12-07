@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sefirah · Academia de Economía</title>
+<meta name="description" content="App de estudio de Economía para la universidad en Colombia: lecciones, rituales de práctica con KaTeX, repaso espaciado, gráficas interactivas, pizarra y laboratorio econométrico. Por FRPROGRAMITY.">
+<meta name="author" content="FRPROGRAMITY · by FR">
+<meta name="theme-color" content="#0E0F13">
+<meta property="og:title" content="Sefirah · Academia de Economía">
+<meta property="og:description" content="Aprende, practica y digiere cada parcial: lecciones, quizzes, pizarra y laboratorio econométrico.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E0F13'/%3E%3Cpath d='M27 12h10v14a16 16 0 1 1-10 0z' fill='none' stroke='%23C9A45C' stroke-width='4'/%3E%3Cpath d='M20 42a12 12 0 0 0 24 0z' fill='%237B5EA7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* VOICE: sobrio y ritual; la niebla adorna los bordes, nunca el área de estudio
+   IDEA: el Castillo de Sefirah como sala de estudio; cada materia es un asiento en la mesa de bronce
+   PICTURE: frasco de poción dentro del anillo de las 9 Secuencias; el líquido es la Digestión en curso
+   COLOUR+TYPE: carbón #0E0F13, medianoche #141A26, dorado envejecido #C9A45C, hueso #EDE6D6, poción #7B5EA7; Cinzel / Inter / Cormorant
+   LAYOUT: banda del emblema, mesa de materias en rejilla, rituales en una columna tranquila de 760px */
+:root{color-scheme:dark;--abyss:#0E0F13;--night:#141A26;--raised:#1C2333;--line:#2A3245;--fog:#8A93A6;--bone:#EDE6D6;--gold:#C9A45C;--goldb:#E0C27A;--goldd:#8C6E35;--potion:#7B5EA7;--arcane:#6C8EBF;--omen:#4F9D7E;--crimson:#B23A48}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--abyss)}
+body{margin:0;color:var(--bone);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;background:radial-gradient(1100px 520px at 12% -8%,rgba(138,147,166,.13),transparent 62%),radial-gradient(900px 480px at 100% 4%,rgba(123,94,167,.10),transparent 60%),var(--abyss);background-attachment:fixed;min-height:100vh}
+.katex{font-size:1.06em;color:inherit}
+:focus-visible{outline:2px solid var(--goldb);outline-offset:2px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#boot{font-family:Cinzel,Georgia,serif;color:var(--gold);text-align:center;padding:30vh 16px 0;letter-spacing:.04em}
+#boot p{font:italic 500 20px "Cormorant Garamond",Georgia,serif;color:var(--fog)}
+</style>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>
+if (window.tailwind) tailwind.config={theme:{extend:{colors:{abyss:'#0E0F13',night:'#141A26',raised:'#1C2333',line:'#2A3245',fog:'#8A93A6',bone:'#EDE6D6',gold:'#C9A45C',goldb:'#E0C27A',goldd:'#8C6E35',potion:'#7B5EA7',arcane:'#6C8EBF',omen:'#4F9D7E',crimson:'#B23A48'},fontFamily:{display:['Cinzel','Georgia','serif'],lore:['"Cormorant Garamond"','Georgia','serif'],sans:['Inter','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}};
+</script>
+<style type="text/tailwindcss">
+@layer components{
+  .plaque{@apply bg-night border border-line rounded-md;box-shadow:inset 0 0 0 3px #141A26,inset 0 0 0 4px rgba(201,164,92,.14)}
+  .btn{@apply inline-flex items-center justify-center gap-2 min-h-[44px] px-4 rounded-md text-[15px] font-medium transition-colors disabled:opacity-40 disabled:cursor-not-allowed}
+  .btn-gold{@apply btn bg-gold text-abyss hover:bg-goldb}
+  .btn-line{@apply btn border border-goldd text-gold hover:border-gold hover:bg-gold/10}
+  .btn-ghost{@apply btn text-fog hover:text-bone hover:bg-raised}
+  .field{@apply w-full min-h-[44px] bg-raised border border-line rounded-md px-3 text-[16px] text-bone}
+  .label{@apply block text-[13px] text-fog mb-1}
+  .chip{@apply inline-flex items-center gap-1 text-[13px] px-2 py-[2px] rounded border border-line text-fog}
+}
+</style>
+</head>
+<body>
+<noscript><p style="font:16px Inter,system-ui,sans-serif;color:#EDE6D6;text-align:center;padding:40px">Sefirah necesita JavaScript activado para funcionar.</p></noscript>
+<div id="root"><div id="boot">Sefirah · Academia de Economía<p>La niebla se abre…</p></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+if (!window.React || !window.ReactDOM || !window.htm) {
+  var b = document.getElementById('boot');
+  if (b) { b.innerHTML = ''; var h = document.createElement('div'); h.textContent = 'Sefirah · Academia de Economía';
+    var p = document.createElement('p'); p.textContent = 'No se pudieron cargar las librerías de la página. Revisa tu conexión a internet (o si una red bloquea cdnjs.cloudflare.com y cdn.jsdelivr.net) y vuelve a cargar. Tu progreso guardado sigue intacto.';
+    var btn = document.createElement('button'); btn.textContent = 'Volver a cargar'; btn.style.cssText = 'margin-top:20px;min-height:44px;padding:0 18px;border-radius:6px;background:#C9A45C;color:#0E0F13;font:600 15px Inter,system-ui,sans-serif;border:0;cursor:pointer';
+    btn.onclick = function () { location.reload(); }; b.appendChild(h); b.appendChild(p); b.appendChild(btn); }
+} else {
+/* ── Dominio (compilado desde src/ con tsc) ── */
+/*__DOMAIN__*/
+/* ── Banco inicial (src/data/seed/questions/*.json) ── */
+const BANCO = /*__BANCO__*/;
+const FORMULAS = /*__FORMULAS__*/;
+/* ── Interfaz ── */
+/*__APP__*/
+}
+</script>
+</body>
+</html>

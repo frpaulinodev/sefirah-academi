@@ -1,0 +1,274 @@
+[
+  {
+    "id": "co-01",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "banrep",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "¿Qué entidad calcula y publica el IPC, el PIB y la tasa de desempleo en Colombia?",
+    "opciones": [
+      "El DANE",
+      "El Banco de la República",
+      "El Ministerio de Hacienda",
+      "La Superintendencia Financiera"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El DANE (Departamento Administrativo Nacional de Estadística) produce las estadísticas oficiales.",
+      "Publica el IPC mensual, el PIB trimestral y los indicadores del mercado laboral."
+    ]
+  },
+  {
+    "id": "co-02",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "banrep",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "¿Cuál es el principal instrumento de política monetaria del Banco de la República?",
+    "opciones": [
+      "La tasa de interés de política",
+      "El impuesto de renta",
+      "El salario mínimo",
+      "El Presupuesto General de la Nación"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La Junta Directiva del Banco de la República fija la tasa de interés de política.",
+      "Esa tasa guía el costo del dinero en la economía y, por esa vía, la inflación."
+    ]
+  },
+  {
+    "id": "co-03",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "banrep",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "La meta de inflación de largo plazo del Banco de la República es:",
+    "opciones": [
+      "3%",
+      "5%",
+      "1%",
+      "10%"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Colombia opera con un esquema de inflación objetivo.",
+      "La meta puntual es 3%, con un rango de más o menos 1 punto porcentual."
+    ]
+  },
+  {
+    "id": "co-04",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "fiscal",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "caso",
+    "contexto": "El peso colombiano se deprecia con fuerza frente al dólar.",
+    "enunciado": "¿Qué efecto es más probable en el corto plazo?",
+    "opciones": [
+      "Las exportaciones ganan competitividad y sube la inflación de bienes importados",
+      "Las importaciones se abaratan",
+      "Baja el valor en pesos de la deuda externa",
+      "La inflación cae de forma automática"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Con el dólar más caro, los productos colombianos resultan más baratos en el exterior.",
+      "Los bienes e insumos importados cuestan más pesos.",
+      "Ese encarecimiento se traslada a los precios internos (pass-through), lo que presiona la inflación."
+    ]
+  },
+  {
+    "id": "co-05",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "fiscal",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "¿Qué encuesta del DANE se usa para medir el desempleo en Colombia?",
+    "opciones": [
+      "La Gran Encuesta Integrada de Hogares (GEIH)",
+      "El Censo Económico",
+      "La Encuesta Anual Manufacturera",
+      "La Encuesta de Calidad del Aire"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La GEIH recoge información de empleo, desempleo e ingresos de los hogares.",
+      "Con ella el DANE calcula la tasa de desempleo mensual."
+    ]
+  },
+  {
+    "id": "co-06",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "pensamiento",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Según la teoría keynesiana, en una recesión con desempleo:",
+    "opciones": [
+      "La demanda agregada es insuficiente y el gasto público puede estabilizar",
+      "Los mercados se ajustan solos y rápido",
+      "El dinero es neutral incluso en el corto plazo",
+      "La oferta crea siempre su propia demanda"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Para Keynes, el producto lo determina la demanda agregada efectiva.",
+      "Con rigideces de precios y salarios, el desempleo no se corrige solo en el corto plazo.",
+      "El gasto público puede compensar la caída de la demanda privada."
+    ]
+  },
+  {
+    "id": "co-07",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "pensamiento",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "La idea de la \"mano invisible\", asociada a la escuela clásica, la planteó:",
+    "opciones": [
+      "Adam Smith",
+      "John Maynard Keynes",
+      "Milton Friedman",
+      "Karl Marx"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Adam Smith la expuso en La riqueza de las naciones (1776).",
+      "Plantea que la búsqueda del interés propio, coordinada por los precios, puede generar bienestar social."
+    ]
+  },
+  {
+    "id": "co-08",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "historia",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "A comienzos de los años noventa, Colombia pasó de un modelo de sustitución de importaciones a:",
+    "opciones": [
+      "La apertura económica, con reducción de aranceles y más integración comercial",
+      "Una economía de planificación central",
+      "Un régimen de cambio fijo con el dólar",
+      "La prohibición de las importaciones"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Durante décadas se protegió la industria nacional con aranceles y restricciones.",
+      "Con la apertura de inicios de los noventa se redujeron aranceles y se buscó más competencia externa."
+    ]
+  },
+  {
+    "id": "co-09",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "historia",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "La Constitución de 1991 estableció que el Banco de la República:",
+    "opciones": [
+      "Es autónomo y su función básica es mantener el poder adquisitivo de la moneda",
+      "Depende directamente del Presidente",
+      "Debe financiar sin límite el déficit del Gobierno",
+      "Fija el salario mínimo cada año"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La Constitución de 1991 le dio autonomía al Banco de la República.",
+      "Su mandato básico es mantener el poder adquisitivo de la moneda, en coordinación con la política económica general."
+    ]
+  },
+  {
+    "id": "co-10",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "banrep",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "La inflación anual en Colombia está muy por encima de la meta y la Junta Directiva del Banco de la República sube la tasa de interés de política.",
+    "enunciado": "¿Cuál es el canal de transmisión esperado?",
+    "opciones": [
+      "El crédito se encarece, cae la demanda agregada y la inflación baja con rezago",
+      "Sube el gasto público y la inflación baja de inmediato",
+      "Bajan las tasas de los bancos y aumenta el consumo",
+      "El peso se deprecia y las importaciones se abaratan"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Sube la tasa de política y los bancos encarecen sus créditos.",
+      "Caen el consumo y la inversión financiados con crédito: baja la demanda agregada.",
+      "Con menos presión de demanda, la inflación converge a la meta con un rezago de varios trimestres."
+    ],
+    "integra": [
+      "banrep",
+      "fiscal"
+    ]
+  },
+  {
+    "id": "co-11",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "pensamiento",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "En plena recesión, el Gobierno aumenta el gasto en infraestructura para reactivar el empleo.",
+    "enunciado": "¿Qué escuela de pensamiento respalda con más claridad esta política?",
+    "opciones": [
+      "La keynesiana",
+      "La clásica",
+      "La monetarista",
+      "La fisiocrática"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La política busca elevar la demanda agregada con gasto público.",
+      "Es el núcleo de la propuesta keynesiana para salir de una recesión.",
+      "Clásicos y monetaristas confían más en el ajuste de los mercados y en reglas estables."
+    ],
+    "integra": [
+      "pensamiento",
+      "fiscal"
+    ]
+  },
+  {
+    "id": "co-12",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "historia",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "mcq",
+    "enunciado": "Durante buena parte del siglo XX, el principal producto de exportación de Colombia fue:",
+    "opciones": [
+      "El café",
+      "El petróleo",
+      "El carbón",
+      "Las flores"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El café dominó las exportaciones colombianas durante gran parte del siglo XX.",
+      "Su precio internacional marcaba el ciclo del sector externo y de los ingresos públicos.",
+      "Desde finales de siglo ganaron peso el petróleo y la minería."
+    ],
+    "integra": [
+      "historia",
+      "fiscal"
+    ]
+  }
+]

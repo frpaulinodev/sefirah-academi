@@ -1,0 +1,256 @@
+[
+  {
+    "id": "mi-01",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "En un mercado, $Q_d = 100 - 2P$ y $Q_s = 20 + 2P$. ¿Cuál es el precio de equilibrio $P^*$?",
+    "respuesta": 20,
+    "pasos": [
+      "Iguala oferta y demanda: $100 - 2P = 20 + 2P$.",
+      "Agrupa términos: $80 = 4P$.",
+      "$P^* = 20$ y $Q^* = 100 - 2(20) = 60$."
+    ]
+  },
+  {
+    "id": "mi-02",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Con $Q_d = 100 - 2P$, calcula la elasticidad precio de la demanda en el equilibrio ($P = 20$, $Q = 60$). Redondea a dos decimales.",
+    "respuesta": -0.67,
+    "pasos": [
+      "Elasticidad punto: $\\varepsilon = \\frac{dQ}{dP}\\cdot\\frac{P}{Q}$.",
+      "La pendiente es $\\frac{dQ}{dP} = -2$.",
+      "$\\varepsilon = -2\\cdot\\frac{20}{60} = -0.67$: demanda inelástica porque $|\\varepsilon| < 1$."
+    ],
+    "tolerancia": 0.011
+  },
+  {
+    "id": "mi-03",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Si la demanda de un bien es inelástica ($|\\varepsilon| < 1$) y la empresa sube el precio, el ingreso total:",
+    "opciones": [
+      "Aumenta",
+      "Disminuye",
+      "No cambia",
+      "Se vuelve cero"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El ingreso total es $IT = P\\cdot Q$.",
+      "Con demanda inelástica, la cantidad cae en menor proporción de lo que sube el precio.",
+      "Domina el efecto precio: el ingreso total aumenta."
+    ]
+  },
+  {
+    "id": "mi-04",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Con $Q_d = 100 - 2P$ y el equilibrio $P^* = 20$, $Q^* = 60$, ¿cuánto vale el excedente del consumidor?",
+    "respuesta": 900,
+    "pasos": [
+      "El precio máximo (intercepto) sale de $Q = 0$: $P_{\\text{máx}} = 50$.",
+      "El excedente es el triángulo bajo la demanda y sobre el precio: $EC = \\frac{1}{2}\\,Q^*\\,(P_{\\text{máx}} - P^*)$.",
+      "$EC = \\frac{1}{2}\\cdot 60\\cdot 30 = 900$."
+    ]
+  },
+  {
+    "id": "mi-05",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "dificultad": 3,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Con $Q_d = 100 - 2P$ y $Q_s = 20 + 2P$, el gobierno cobra a los vendedores un impuesto de 10 por unidad. ¿Qué precio paga ahora el consumidor?",
+    "respuesta": 25,
+    "pasos": [
+      "El vendedor recibe $P - 10$: la oferta pasa a $Q_s = 20 + 2(P - 10) = 2P$.",
+      "Nuevo equilibrio: $100 - 2P = 2P \\Rightarrow P = 25$.",
+      "El consumidor paga 25, el vendedor recibe 15 y $Q = 50$: la carga se reparte 5 y 5 porque las pendientes son iguales."
+    ]
+  },
+  {
+    "id": "mi-06",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "dificultad": 3,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Un consumidor tiene $U(x,y) = x^{0.5}y^{0.5}$, ingreso $M = 100$, $P_x = 2$ y $P_y = 5$. ¿Cuántas unidades de $x$ compra en el óptimo?",
+    "respuesta": 25,
+    "pasos": [
+      "Óptimo: $TMS = \\frac{UMg_x}{UMg_y} = \\frac{y}{x} = \\frac{P_x}{P_y} = \\frac{2}{5}$.",
+      "Entonces $y = \\frac{2}{5}x$. Sustituye en la restricción: $2x + 5\\cdot\\frac{2}{5}x = 100$.",
+      "$4x = 100 \\Rightarrow x^* = 25$ e $y^* = 10$. Atajo Cobb-Douglas: $x^* = \\frac{\\alpha M}{P_x} = \\frac{0.5\\cdot 100}{2}$."
+    ]
+  },
+  {
+    "id": "mi-07",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Cae el precio de un bien normal. El efecto sustitución y el efecto ingreso:",
+    "opciones": [
+      "Ambos aumentan la cantidad demandada",
+      "El de sustitución la aumenta y el de ingreso la reduce",
+      "Ambos la reducen",
+      "Solo actúa el efecto ingreso"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El efecto sustitución siempre va en sentido contrario al precio: si el precio baja, se compra más.",
+      "La baja de precio sube el ingreso real; si el bien es normal, también se compra más.",
+      "Los dos efectos se refuerzan. En un bien inferior se oponen (y en un Giffen domina el ingreso)."
+    ],
+    "subtema": "efectos ingreso y sustitución"
+  },
+  {
+    "id": "mi-08",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Una empresa en competencia perfecta maximiza su beneficio produciendo donde:",
+    "opciones": [
+      "$P = CMg$",
+      "$P = CMe$ mínimo, siempre",
+      "$IMg > CMg$",
+      "El costo total es mínimo"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "En competencia perfecta la empresa es precio-aceptante: $IMg = P$.",
+      "Maximizar $\\pi = IT - CT$ exige $IMg = CMg$.",
+      "Por tanto produce donde $P = CMg$, en el tramo creciente del costo marginal."
+    ]
+  },
+  {
+    "id": "mi-09",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "dificultad": 3,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Un monopolista enfrenta $P = 100 - Q$ y tiene costo marginal constante $CMg = 20$. ¿Qué cantidad produce?",
+    "respuesta": 40,
+    "pasos": [
+      "Ingreso total: $IT = 100Q - Q^2$, así que $IMg = 100 - 2Q$.",
+      "Condición del monopolio: $IMg = CMg \\Rightarrow 100 - 2Q = 20$.",
+      "$Q^* = 40$ y el precio sale de la demanda: $P = 60$."
+    ]
+  },
+  {
+    "id": "mi-10",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "bienestar",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "caso",
+    "contexto": "Una curtiembre a orillas del río Bogotá vierte residuos sin pagar por el daño que causa a quienes viven aguas abajo.",
+    "enunciado": "Sin intervención, el mercado de cueros:",
+    "opciones": [
+      "Produce más que el óptimo social, porque el costo marginal privado es menor que el social",
+      "Produce exactamente el óptimo social",
+      "Produce menos que el óptimo social",
+      "Corrige solo la externalidad a través de los precios"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Es una externalidad negativa: $CMg_{social} = CMg_{privado} + \\text{daño marginal}$.",
+      "La firma decide con su costo privado, más bajo, así que produce donde $P = CMg_{privado}$.",
+      "Resultado: sobreproducción y pérdida de bienestar. Una solución es un impuesto pigouviano igual al daño marginal."
+    ]
+  },
+  {
+    "id": "mi-11",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "bienestar",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "Con $Q_d = 100 - 2P$, $Q_s = 20 + 2P$ y un impuesto de 10 por unidad, la cantidad cae de 60 a 50. ¿Cuánto vale la pérdida irrecuperable de eficiencia?",
+    "respuesta": 50,
+    "pasos": [
+      "La pérdida es el triángulo entre la cantidad sin impuesto y con impuesto.",
+      "$PIE = \\frac{1}{2}\\cdot t\\cdot (Q_0 - Q_t)$.",
+      "$PIE = \\frac{1}{2}\\cdot 10\\cdot (60 - 50) = 50$."
+    ],
+    "integra": [
+      "mercado",
+      "bienestar"
+    ]
+  },
+  {
+    "id": "mi-12",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "Sube el ingreso de los hogares y la cantidad demandada de pasajes de bus intermunicipal cae.",
+    "enunciado": "¿Qué tipo de bien es y qué signo tiene su elasticidad ingreso?",
+    "opciones": [
+      "Bien inferior, elasticidad ingreso negativa",
+      "Bien de lujo, elasticidad ingreso mayor que 1",
+      "Bien necesario, elasticidad ingreso entre 0 y 1",
+      "Bien Giffen, elasticidad precio positiva"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Elasticidad ingreso: $\\varepsilon_M = \\frac{\\%\\Delta Q}{\\%\\Delta M}$.",
+      "El ingreso sube y la cantidad baja, así que $\\varepsilon_M < 0$.",
+      "Eso define un bien inferior: con más ingreso se sustituye por opciones como el avión o el carro propio."
+    ],
+    "integra": [
+      "consumidor",
+      "mercado"
+    ]
+  },
+  {
+    "id": "mi-13",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "Con $P = 100 - Q$ y $CMg = 20$, el monopolio produce $Q = 40$ a $P = 60$. ¿Cuál es la pérdida de bienestar frente a competencia perfecta?",
+    "respuesta": 800,
+    "pasos": [
+      "En competencia $P = CMg$: $100 - Q = 20 \\Rightarrow Q_c = 80$.",
+      "La pérdida es el triángulo entre $Q = 40$ y $Q = 80$, con altura $P_m - CMg = 60 - 20 = 40$.",
+      "$PIE = \\frac{1}{2}\\cdot 40\\cdot 40 = 800$."
+    ],
+    "integra": [
+      "firma",
+      "bienestar"
+    ]
+  }
+]

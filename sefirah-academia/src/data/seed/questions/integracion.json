@@ -1,0 +1,219 @@
+[
+  {
+    "id": "in-01",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "pasos",
+    "enunciado": "Colombia produce 1 tonelada de café con 10 horas o 1 tonelada de flores con 5 horas. ¿Cuál es el costo de oportunidad de 1 tonelada de café en Colombia, medido en toneladas de flores?",
+    "respuesta": 2,
+    "pasos": [
+      "Costo de oportunidad del café = horas del café / horas de las flores.",
+      "$\\frac{10}{5} = 2$ toneladas de flores por tonelada de café."
+    ]
+  },
+  {
+    "id": "in-02",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "El costo de oportunidad del café es 2 toneladas de flores en Colombia y 3 en Ecuador. ¿En qué debería especializarse Colombia?",
+    "opciones": [
+      "En café",
+      "En flores",
+      "En ambos por igual",
+      "En ninguno: no conviene comerciar"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La ventaja comparativa la tiene quien produce con menor costo de oportunidad.",
+      "Colombia renuncia a menos flores por cada tonelada de café (2 frente a 3).",
+      "Colombia se especializa en café y Ecuador en flores: ambos ganan con el comercio."
+    ]
+  },
+  {
+    "id": "in-03",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En un país pequeño, un arancel a la importación de un bien normalmente:",
+    "opciones": [
+      "Sube el precio interno, aumenta la producción nacional y reduce el consumo",
+      "Baja el precio interno",
+      "Aumenta las importaciones",
+      "No afecta el precio interno"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El precio interno pasa a ser el precio mundial más el arancel.",
+      "Los productores nacionales venden más y los consumidores compran menos.",
+      "Las importaciones caen y aparece una pérdida de eficiencia."
+    ]
+  },
+  {
+    "id": "in-04",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "publica",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Un bien público puro se caracteriza por ser:",
+    "opciones": [
+      "No rival y no excluible",
+      "Rival y excluible",
+      "Rival y no excluible",
+      "No rival y excluible"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "No rival: que una persona lo use no reduce lo que queda para otra.",
+      "No excluible: no se puede impedir que alguien lo use.",
+      "Ejemplo: la defensa nacional. Por el problema del polizón, el mercado lo provee de menos."
+    ]
+  },
+  {
+    "id": "in-05",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "publica",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Un impuesto pigouviano busca:",
+    "opciones": [
+      "Igualar el costo privado al costo social de una externalidad negativa",
+      "Aumentar el recaudo sin cambiar comportamientos",
+      "Subsidiar a las empresas contaminantes",
+      "Eliminar todos los bienes públicos"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La externalidad separa el costo privado del social.",
+      "Un impuesto igual al daño marginal hace que la firma internalice ese costo.",
+      "Así la cantidad producida vuelve al óptimo social."
+    ]
+  },
+  {
+    "id": "in-06",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "investigacion",
+    "dificultad": 1,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "Para estudiar la evolución de la tasa de interés de política en Colombia, la fuente primaria más adecuada es:",
+    "opciones": [
+      "Las series estadísticas del Banco de la República",
+      "Un blog de opinión económica",
+      "Una red social de noticias",
+      "Un resumen de otro estudiante"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "La fuente primaria es la entidad que produce el dato.",
+      "El Banco de la República publica las series históricas de su tasa de política."
+    ]
+  },
+  {
+    "id": "in-07",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "investigacion",
+    "dificultad": 2,
+    "evaluacion": "ambas",
+    "tipo": "mcq",
+    "enunciado": "En un ensayo de investigación, una buena pregunta de investigación debe ser:",
+    "opciones": [
+      "Específica, delimitada en tiempo y lugar, y respondible con datos disponibles",
+      "Lo más amplia posible para cubrir todo el tema",
+      "Una opinión que no necesita datos",
+      "Una pregunta de respuesta sí o no sin contexto"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Delimitar tiempo, lugar y población hace la pregunta respondible.",
+      "Comprobar antes que existan datos (DANE, BanRep, encuestas) evita callejones sin salida."
+    ]
+  },
+  {
+    "id": "in-08",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "dificultad": 3,
+    "evaluacion": "final",
+    "tipo": "pasos",
+    "enunciado": "Un país pequeño importa un bien a precio mundial 10. Con un arancel de 2 por unidad, las importaciones bajan a 30 unidades. ¿Cuánto recauda el gobierno?",
+    "respuesta": 60,
+    "pasos": [
+      "Recaudo arancelario $=$ arancel $\\times$ importaciones con arancel.",
+      "$2\\times 30 = 60$.",
+      "Ese recaudo es una transferencia; la pérdida de eficiencia son los dos triángulos de producción y consumo."
+    ],
+    "integra": [
+      "comercio",
+      "publica"
+    ]
+  },
+  {
+    "id": "in-09",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "investigacion",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "caso",
+    "contexto": "Quieres evaluar si un subsidio de transporte para estudiantes en Medellín aumentó la asistencia universitaria.",
+    "enunciado": "¿Qué diseño de investigación es más sólido?",
+    "opciones": [
+      "Comparar el cambio en la asistencia de beneficiarios frente a un grupo similar no beneficiario, antes y después (diferencias en diferencias)",
+      "Comparar solo la asistencia de los beneficiarios después del subsidio",
+      "Preguntar a los beneficiarios si les gustó el subsidio",
+      "Comparar Medellín con otro país"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "Mirar solo a los beneficiarios no separa el efecto del subsidio de otras tendencias.",
+      "Un grupo de control similar muestra qué habría pasado sin el subsidio.",
+      "Diferencias en diferencias resta el cambio del control al cambio de los tratados."
+    ],
+    "integra": [
+      "investigacion",
+      "publica"
+    ]
+  },
+  {
+    "id": "in-10",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "dificultad": 2,
+    "evaluacion": "final",
+    "tipo": "mcq",
+    "enunciado": "Para medir la apertura comercial de Colombia en un ensayo, un indicador estándar es:",
+    "opciones": [
+      "(Exportaciones + Importaciones) / PIB",
+      "Exportaciones − Importaciones",
+      "PIB / población",
+      "Inflación − tasa de interés"
+    ],
+    "respuesta": 0,
+    "pasos": [
+      "El grado de apertura mide el peso del comercio exterior en la economía.",
+      "Se calcula como $(X + M)/PIB$ con datos del DANE y del Banco de la República."
+    ],
+    "integra": [
+      "comercio",
+      "investigacion"
+    ]
+  }
+]

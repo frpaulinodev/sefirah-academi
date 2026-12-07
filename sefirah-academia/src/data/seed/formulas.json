@@ -1,0 +1,382 @@
+[
+  {
+    "id": "f-potencia",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "derivadas",
+    "titulo": "Regla de la potencia",
+    "formula": "\\frac{d}{dx}\\,x^n = n\\,x^{n-1}",
+    "explicacion": "Base de todo costo, ingreso o beneficio marginal: si $C(q) = 0.5q^2$, entonces $CMg = q$."
+  },
+  {
+    "id": "f-cadena",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "derivadas",
+    "titulo": "Regla de la cadena",
+    "formula": "\\frac{d}{dx}\\,f(g(x)) = f'(g(x))\\cdot g'(x)",
+    "explicacion": "Aparece al derivar utilidades o producciones compuestas, como $\\ln(Q(L))$."
+  },
+  {
+    "id": "f-elasticidad-cd",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "parciales",
+    "titulo": "Elasticidad parcial",
+    "formula": "\\varepsilon_{Q,L} = \\frac{\\partial Q}{\\partial L}\\cdot\\frac{L}{Q}",
+    "explicacion": "En una Cobb-Douglas $Q = AL^{\\alpha}K^{\\beta}$ la elasticidad respecto a $L$ es $\\alpha$."
+  },
+  {
+    "id": "f-lagrange",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "optimizacion",
+    "titulo": "Lagrangiano",
+    "formula": "\\mathcal{L} = f(x,y) + \\lambda\\,\\big[c - g(x,y)\\big]",
+    "explicacion": "Condiciones: $f_x = \\lambda g_x$, $f_y = \\lambda g_y$ y $g(x,y) = c$. $\\lambda$ es el valor marginal de relajar la restricción."
+  },
+  {
+    "id": "f-hessiano",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "optimizacion",
+    "titulo": "Segundo orden con dos variables",
+    "formula": "|H| = f_{xx}\\,f_{yy} - f_{xy}^2",
+    "explicacion": "Mínimo si $f_{xx} > 0$ y $|H| > 0$; máximo si $f_{xx} < 0$ y $|H| > 0$; punto de silla si $|H| < 0$."
+  },
+  {
+    "id": "f-det",
+    "area": "cuantitativo",
+    "materia": "mate",
+    "tema": "algebra",
+    "titulo": "Determinante e inversa 2×2",
+    "formula": "A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+    "explicacion": "Solo existe si $|A| = ad - bc \\neq 0$. Sirve para resolver sistemas $Ax = b$ como $x = A^{-1}b$."
+  },
+  {
+    "id": "f-elasticidad",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "titulo": "Elasticidad precio de la demanda",
+    "formula": "\\varepsilon = \\frac{dQ}{dP}\\cdot\\frac{P}{Q}",
+    "explicacion": "Inelástica si $|\\varepsilon| < 1$ (subir el precio aumenta el ingreso total), elástica si $|\\varepsilon| > 1$.",
+    "grafica": "mercado"
+  },
+  {
+    "id": "f-arco",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "titulo": "Elasticidad arco (punto medio)",
+    "formula": "\\varepsilon = \\frac{\\Delta Q / \\bar{Q}}{\\Delta P / \\bar{P}}",
+    "explicacion": "Se usa cuando solo hay dos puntos de datos; $\\bar Q$ y $\\bar P$ son los promedios."
+  },
+  {
+    "id": "f-img-elast",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "titulo": "Ingreso marginal y elasticidad",
+    "formula": "IMg = P\\left(1 + \\frac{1}{\\varepsilon}\\right)",
+    "explicacion": "Explica por qué un monopolista nunca produce en el tramo inelástico: ahí $IMg < 0$."
+  },
+  {
+    "id": "f-excedentes",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "mercado",
+    "titulo": "Excedentes con curvas lineales",
+    "formula": "EC = \\tfrac{1}{2}\\,Q^*\\,(P_{m\\acute{a}x} - P^*) \\qquad EP = \\tfrac{1}{2}\\,Q^*\\,(P^* - P_{m\\acute{i}n})",
+    "explicacion": "Son las áreas de los triángulos sobre y bajo el precio de equilibrio.",
+    "grafica": "mercado"
+  },
+  {
+    "id": "f-pie",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "bienestar",
+    "titulo": "Pérdida irrecuperable de un impuesto",
+    "formula": "PIE = \\tfrac{1}{2}\\; t\\;(Q_0 - Q_t)",
+    "explicacion": "La carga se reparte según las pendientes: paga más el lado más inelástico.",
+    "grafica": "mercado"
+  },
+  {
+    "id": "f-tms",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "titulo": "Condición de óptimo del consumidor",
+    "formula": "TMS_{x,y} = \\frac{UMg_x}{UMg_y} = \\frac{P_x}{P_y}",
+    "explicacion": "La curva de indiferencia es tangente a la restricción presupuestaria.",
+    "grafica": "consumidor"
+  },
+  {
+    "id": "f-cd-demanda",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "titulo": "Demandas Cobb-Douglas",
+    "formula": "U = x^{\\alpha}y^{1-\\alpha} \\;\\Rightarrow\\; x^* = \\frac{\\alpha M}{P_x},\\quad y^* = \\frac{(1-\\alpha)M}{P_y}",
+    "explicacion": "El consumidor gasta siempre la fracción $\\alpha$ de su ingreso en $x$.",
+    "grafica": "consumidor"
+  },
+  {
+    "id": "f-slutsky",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "consumidor",
+    "titulo": "Ecuación de Slutsky",
+    "formula": "\\frac{\\partial x}{\\partial P_x} = \\frac{\\partial h}{\\partial P_x} - x\\,\\frac{\\partial x}{\\partial M}",
+    "explicacion": "Efecto total = efecto sustitución (demanda compensada $h$) + efecto ingreso. Si el bien es normal, ambos van en la misma dirección."
+  },
+  {
+    "id": "f-competencia",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "titulo": "Firma en competencia perfecta",
+    "formula": "P = CMg \\quad\\text{(con } CMg \\text{ creciente)}",
+    "explicacion": "Cierra en el corto plazo si $P < \\min CVMe$; en el largo plazo $P = \\min CMe$ y el beneficio económico es cero."
+  },
+  {
+    "id": "f-monopolio",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "titulo": "Monopolio e índice de Lerner",
+    "formula": "IMg = CMg \\qquad \\frac{P - CMg}{P} = -\\frac{1}{\\varepsilon}",
+    "explicacion": "Con demanda $P = a - bQ$ y $CMg = c$: $Q_m = \\frac{a-c}{2b}$, la mitad de la cantidad competitiva.",
+    "grafica": "monopolio"
+  },
+  {
+    "id": "f-cournot",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "firma",
+    "titulo": "Duopolio de Cournot",
+    "formula": "P = a - b(q_1 + q_2),\\ CMg = c \\;\\Rightarrow\\; q_i^* = \\frac{a - c}{3b}",
+    "explicacion": "Cada firma elige su cantidad tomando la del rival como dada. El total queda entre monopolio y competencia."
+  },
+  {
+    "id": "f-pigou",
+    "area": "micro",
+    "materia": "micro",
+    "tema": "bienestar",
+    "titulo": "Externalidad e impuesto pigouviano",
+    "formula": "CMg_{social} = CMg_{privado} + DMg \\qquad t^* = DMg(Q^{opt})",
+    "explicacion": "El impuesto igual al daño marginal en el óptimo hace que la firma internalice la externalidad."
+  },
+  {
+    "id": "f-pib",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "cuentas",
+    "titulo": "PIB por el gasto",
+    "formula": "Y = C + I + G + (X - M)",
+    "explicacion": "El DANE publica el PIB por los enfoques de gasto, oferta e ingreso."
+  },
+  {
+    "id": "f-deflactor",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "cuentas",
+    "titulo": "Deflactor e inflación",
+    "formula": "\\text{Deflactor} = \\frac{PIB_{nom}}{PIB_{real}}\\times 100 \\qquad \\pi_t = \\frac{IPC_t - IPC_{t-1}}{IPC_{t-1}}\\times 100",
+    "explicacion": "El deflactor cubre todo lo producido; el IPC, la canasta de los hogares."
+  },
+  {
+    "id": "f-mercado-laboral",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "cuentas",
+    "titulo": "Indicadores del mercado laboral",
+    "formula": "TD = \\frac{D}{PEA}\\times 100 \\qquad TGP = \\frac{PEA}{PET}\\times 100",
+    "explicacion": "Tasa de desempleo y tasa global de participación, como las reporta el DANE con la GEIH."
+  },
+  {
+    "id": "f-multiplicador",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "titulo": "Multiplicadores keynesianos",
+    "formula": "k = \\frac{1}{1-c} \\qquad k_t = \\frac{1}{1 - c(1-t)}",
+    "explicacion": "Con impuesto proporcional $t$ el multiplicador es menor. El de presupuesto equilibrado vale 1.",
+    "grafica": "islm"
+  },
+  {
+    "id": "f-islm",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "titulo": "Modelo IS-LM",
+    "formula": "IS:\\; Y = C(Y-T) + I(i) + G \\qquad LM:\\; \\frac{M}{P} = L(Y,\\,i)",
+    "explicacion": "La IS reúne el equilibrio de bienes; la LM, el del dinero. Su cruce da $Y^*$ e $i^*$.",
+    "grafica": "islm"
+  },
+  {
+    "id": "f-fisher",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "islm",
+    "titulo": "Ecuación de Fisher",
+    "formula": "i \\approx r + \\pi^e",
+    "explicacion": "La tasa nominal es la real más la inflación esperada. Base para leer la tasa de política del BanRep."
+  },
+  {
+    "id": "f-mundell",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "abierta",
+    "titulo": "Mundell-Fleming (movilidad perfecta)",
+    "formula": "IS^*:\\; Y = C + I(i^*) + G + NX(e) \\qquad LM^*:\\; \\frac{M}{P} = L(Y,\\,i^*)",
+    "explicacion": "Tipo flexible: la política monetaria mueve $Y$, la fiscal no. Tipo fijo: al revés.",
+    "grafica": "mundell"
+  },
+  {
+    "id": "f-tcr",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "abierta",
+    "titulo": "Tipo de cambio real",
+    "formula": "\\varepsilon = \\frac{e\\,P^*}{P}",
+    "explicacion": "Con $e$ en pesos por dólar, un aumento de $\\varepsilon$ es una depreciación real: los bienes colombianos se abaratan afuera."
+  },
+  {
+    "id": "f-phillips",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "titulo": "Curva de Phillips con expectativas",
+    "formula": "\\pi = \\pi^e - \\beta\\,(u - u_n)",
+    "explicacion": "A corto plazo hay disyuntiva entre inflación y desempleo; a largo plazo ($\\pi = \\pi^e$) la curva es vertical en $u_n$.",
+    "grafica": "phillips"
+  },
+  {
+    "id": "f-oada",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "titulo": "Oferta y demanda agregadas",
+    "formula": "OA_{cp}:\\; P = P^e + k\\,(Y - Y_n) \\qquad OA_{lp}:\\; Y = Y_n",
+    "explicacion": "Choque de demanda: $P$ e $Y$ se mueven juntos. Choque de oferta: estanflación.",
+    "grafica": "oada"
+  },
+  {
+    "id": "f-okun",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "titulo": "Ley de Okun",
+    "formula": "\\frac{Y - Y^*}{Y^*} = -\\beta\\,(u - u_n)",
+    "explicacion": "Por cada punto de desempleo sobre la tasa natural, el producto cae unos $\\beta$ puntos bajo el potencial."
+  },
+  {
+    "id": "f-solow",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "titulo": "Modelo de Solow",
+    "formula": "\\Delta k = s\\,f(k) - (n + \\delta)\\,k",
+    "explicacion": "Estado estacionario: $s\\,f(k^*) = (n+\\delta)\\,k^*$. Más ahorro sube el nivel de $k^*$, no la tasa de crecimiento de largo plazo."
+  },
+  {
+    "id": "f-regla70",
+    "area": "macro",
+    "materia": "macro",
+    "tema": "oada",
+    "titulo": "Regla del 70",
+    "formula": "\\text{años para duplicar} \\approx \\frac{70}{g}",
+    "explicacion": "Con $g$ en porcentaje anual: al 3,5% el PIB per cápita se duplica en unos 20 años."
+  },
+  {
+    "id": "f-mco",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "titulo": "MCO en regresión simple",
+    "formula": "\\hat\\beta_1 = \\frac{\\sum (x_i - \\bar x)(y_i - \\bar y)}{\\sum (x_i - \\bar x)^2} \\qquad \\hat\\beta_0 = \\bar y - \\hat\\beta_1 \\bar x",
+    "explicacion": "Equivale a $\\hat\\beta_1 = \\frac{Cov(x,y)}{Var(x)}$."
+  },
+  {
+    "id": "f-mco-matriz",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "titulo": "MCO en forma matricial",
+    "formula": "\\hat\\beta = (X'X)^{-1}X'y \\qquad Var(\\hat\\beta) = \\sigma^2 (X'X)^{-1}",
+    "explicacion": "La segunda fórmula solo vale con homocedasticidad; si no, se usan errores robustos."
+  },
+  {
+    "id": "f-r2",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "titulo": "Bondad de ajuste",
+    "formula": "R^2 = \\frac{SCE}{SCT} = 1 - \\frac{SCR}{SCT} \\qquad \\bar R^2 = 1 - (1 - R^2)\\frac{n-1}{n-k-1}",
+    "explicacion": "El $\\bar R^2$ penaliza agregar regresores que no aportan."
+  },
+  {
+    "id": "f-t",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "prob",
+    "titulo": "Estadístico t",
+    "formula": "t = \\frac{\\hat\\beta_j - \\beta_{j,0}}{ee(\\hat\\beta_j)}",
+    "explicacion": "Al 5% con muestra grande se rechaza $H_0$ si $|t| > 1.96$."
+  },
+  {
+    "id": "f-logs",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "mco",
+    "titulo": "Interpretación con logaritmos",
+    "formula": "\\begin{array}{ll} \\text{log-log:} & \\beta = \\text{elasticidad} \\\\ \\text{log-lin:} & 100\\,\\beta\\,\\%\\ \\text{por unidad de } x \\\\ \\text{lin-log:} & \\beta/100 \\text{ unidades por } 1\\%\\ \\text{de } x \\end{array}",
+    "explicacion": "Pregunta casi segura en parciales de econometría."
+  },
+  {
+    "id": "f-vif",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "problemas",
+    "titulo": "Multicolinealidad: VIF",
+    "formula": "VIF_j = \\frac{1}{1 - R_j^2}",
+    "explicacion": "$R_j^2$ sale de regresar $x_j$ sobre los demás regresores. Un VIF mayor que 10 suele indicar problema."
+  },
+  {
+    "id": "f-dw",
+    "area": "econometria",
+    "materia": "econo",
+    "tema": "panel",
+    "titulo": "Durbin-Watson",
+    "formula": "DW \\approx 2\\,(1 - \\hat\\rho)",
+    "explicacion": "Cerca de 2: sin autocorrelación de primer orden; cerca de 0: autocorrelación positiva."
+  },
+  {
+    "id": "f-apertura",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "titulo": "Grado de apertura",
+    "formula": "\\text{Apertura} = \\frac{X + M}{PIB}",
+    "explicacion": "Indicador estándar para ensayos sobre comercio exterior colombiano."
+  },
+  {
+    "id": "f-ventaja",
+    "area": "integracion",
+    "materia": "internacional",
+    "tema": "comercio",
+    "titulo": "Ventaja comparativa",
+    "formula": "CO_A = \\frac{\\text{horas para producir } A}{\\text{horas para producir } B}",
+    "explicacion": "Se especializa quien tiene el menor costo de oportunidad, no quien produce más rápido."
+  },
+  {
+    "id": "f-gini",
+    "area": "contexto",
+    "materia": "colombia",
+    "tema": "fiscal",
+    "titulo": "Coeficiente de Gini",
+    "formula": "G = \\frac{A}{A + B}",
+    "explicacion": "$A$ es el área entre la línea de igualdad y la curva de Lorenz; $B$, el área bajo la curva. 0 es igualdad total y 1, desigualdad total."
+  }
+]
